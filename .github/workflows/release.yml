@@ -281,7 +281,7 @@ jobs:
           ls -l "${out}"
 
       - name: Upload the firmware
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: firmware-${{ matrix.crate }}
           path: ${{ runner.temp }}/firmware/
@@ -334,7 +334,7 @@ jobs:
           ls -l "${out}"
 
       - name: Upload the charts
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: charts
           path: ${{ runner.temp }}/charts/
@@ -366,7 +366,7 @@ jobs:
           cat "${RUNNER_TEMP}/notes/release-notes.md" >> "${GITHUB_STEP_SUMMARY}"
 
       - name: Upload the notes
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-notes
           path: ${{ runner.temp }}/notes/release-notes.md
@@ -435,7 +435,7 @@ jobs:
         run: deploy/release/checksums.sh "${RUNNER_TEMP}/release/assets"
 
       - name: Upload the verified bundle
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-bundle
           path: ${{ runner.temp }}/release/
@@ -599,7 +599,7 @@ jobs:
 
       - name: Upload the dry-run release
         if: needs.mode.outputs.dry_run == 'true'
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: release-${{ needs.mode.outputs.version }}-dry-run
           path: ${{ runner.temp }}/release/
