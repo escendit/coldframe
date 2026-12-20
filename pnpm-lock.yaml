@@ -205,8 +205,8 @@ importers:
         specifier: workspace:*
         version: link:../../../packages/ts/api-client
       '@escendit/sveltekit-auth-keycloak':
-        specifier: 0.1.0-rc.12
-        version: 0.1.0-rc.12(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))
+        specifier: 0.1.0-rc.14
+        version: 0.1.0-rc.14(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))
       '@escendit/sveltekit-session':
         specifier: 0.1.0-rc.12
         version: 0.1.0-rc.12(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))
@@ -363,11 +363,11 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@escendit/sveltekit-auth-keycloak@0.1.0-rc.12':
-    resolution: {integrity: sha512-ejggcRweQiA18QelWVFijVHTpyUd9KDK+Rz6z4gYkuZhhfTfJGSbBoU8BjL1EKJv1eNQSV9Xotp5Bimj6vJuNA==}
+  '@escendit/sveltekit-auth-keycloak@0.1.0-rc.14':
+    resolution: {integrity: sha512-BWnWN/k03YQsw4QuJuPxIOah71ATJ417XQ/21wTH/0kDbRD0Qt5/5+U80FadW7u3Eb7/JKF1ol7N0B7/cTQzKg==}
     engines: {bun: '>=1.3.1'}
     peerDependencies:
-      '@sveltejs/kit': ^2.62.0 || ^3.0.0-next.25
+      '@sveltejs/kit': ^3.0.0
       svelte: ^5.0.0
 
   '@escendit/sveltekit-session@0.1.0-rc.12':
@@ -375,6 +375,13 @@ packages:
     engines: {bun: '>=1.3.1'}
     peerDependencies:
       '@sveltejs/kit': ^2.62.0 || ^3.0.0-next.25
+      svelte: ^5.0.0
+
+  '@escendit/sveltekit-session@0.1.0-rc.14':
+    resolution: {integrity: sha512-108wpmwtlgKfiJ0hAA5lQH3LESV4HX8uZbIxRQKachBqQmLN58UvwkjUTvYZnR2AMZKB6U5Da9mCabwncVCUCQ==}
+    engines: {bun: '>=1.3.1'}
+    peerDependencies:
+      '@sveltejs/kit': ^3.0.0
       svelte: ^5.0.0
 
   '@eslint-community/eslint-utils@4.10.1':
@@ -1954,15 +1961,21 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@escendit/sveltekit-auth-keycloak@0.1.0-rc.12(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))':
+  '@escendit/sveltekit-auth-keycloak@0.1.0-rc.14(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))':
     dependencies:
-      '@escendit/sveltekit-session': 0.1.0-rc.12(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))
+      '@escendit/sveltekit-session': 0.1.0-rc.14(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))
       '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1))
       jose: 6.2.12
       openid-client: 6.8.8
       svelte: 5.57.1(@typescript-eslint/types@8.70.1)
 
   '@escendit/sveltekit-session@0.1.0-rc.12(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))':
+    dependencies:
+      '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1))
+      base58-js: 3.0.3
+      svelte: 5.57.1(@typescript-eslint/types@8.70.1)
+
+  '@escendit/sveltekit-session@0.1.0-rc.14(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))':
     dependencies:
       '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.1(@typescript-eslint/types@8.70.1))(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1)))(svelte@5.57.1(@typescript-eslint/types@8.70.1))(typescript@6.0.3)(vite@8.3.1(@types/node@24.19.0)(yaml@2.9.1))
       base58-js: 3.0.3
