@@ -24,9 +24,9 @@
       },
       "Escendit.Orleans.Migrations.Cluster.PostgreSQL": {
         "type": "Direct",
-        "requested": "[10.3.1-rc.0, )",
-        "resolved": "10.3.1-rc.0",
-        "contentHash": "R/B1duUw+rXkVkJ+zfoZuHU9eIvhCmNRJTR+zXyxb2FErj/33q16UG6EOAvjpxMuocyFb9gaWft0rNeZY6XWBg==",
+        "requested": "[10.3.1-rc.1, )",
+        "resolved": "10.3.1-rc.1",
+        "contentHash": "bWQsJ50PCIpjGzizh7+529WKrbuMB4fuvRtAqqYzebRXrtadj9rIiYmn6sfcs2uRCLKN+ww2vWaZnhI2UmMRmA==",
         "dependencies": {
           "FluentMigrator": "8.0.1",
           "FluentMigrator.Extensions.Postgres": "8.0.1",
