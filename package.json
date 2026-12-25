@@ -4,7 +4,7 @@
   "description": "Workspace root for the Coldframe TypeScript packages",
   "license": "Apache-2.0",
   "type": "module",
-  "packageManager": "pnpm@12.6.0",
+  "packageManager": "pnpm@12.10.0",
   "engines": {
     "node": ">=24"
   },
