@@ -54,7 +54,7 @@
   </ItemGroup>
   <!-- Edge API authentication: Keycloak access tokens (AD-4). Follows the ASP.NET Core runtime. -->
   <ItemGroup>
-    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.12" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.16" />
   </ItemGroup>
   <!-- Keycloak event pipeline (AD-3, AD-5): the Server's Temporal workers for the Keycloak admin and user events. -->
   <ItemGroup>
